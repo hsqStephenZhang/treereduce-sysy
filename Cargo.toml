@@ -1,0 +1,16 @@
+[package]
+name = "treereduce-sysy"
+description = "Fast, parallel, syntax-aware program reducer for sysy"
+version = "0.1.0"
+keywords = ["program-reducer", "minimization", "test-case-reduction", "sysy"]
+edition = "2024"
+authors = ["Chong Zhang <stephenzhang666666@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+homepage = "https://github.com/hsqStephenZhang/treereduce-sysy"
+repository = "https://github.com/hsqStephenZhang/treereduce-sysy"
+
+[dependencies]
+anyhow = "1.0"
+treereduce = { version = "0.4", features = ["cli"] }
+tree-sitter-sysy = "0.1"
