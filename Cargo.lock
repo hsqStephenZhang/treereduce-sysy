@@ -669,7 +669,7 @@ dependencies = [
 
 [[package]]
 name = "treereduce-sysy"
-version = "0.4.1"
+version = "0.1.0"
 dependencies = [
  "anyhow",
  "tree-sitter-sysy",
